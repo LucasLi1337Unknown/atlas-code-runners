@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C++17 在线运行器</title><link rel="stylesheet" href="./runner.css"><script src="./runner.js" defer></script></head>
+<body data-language="cpp">
+<header><a href="./">← 返回运行器</a><a href="./python.html">Python 运行器 ↗</a></header>
+<main><h1>C++17 在线运行器</h1><p class="note">点击运行会把代码和输入发送到 Wandbox 编译。请勿输入密码或个人资料。</p>
+<div class="tools"><label for="sample">示例</label><select id="sample"><option value="sum">两数相加</option><option value="loop">输出平方数</option></select><button type="button" id="reset">恢复示例</button></div>
+<div class="layout">
+<div><label for="source">代码</label><textarea id="source" rows="16" maxlength="24000" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea></div>
+<div><label for="input">标准输入（stdin）</label><textarea id="input" rows="5" maxlength="12000" spellcheck="false" autocapitalize="off"></textarea>
+<strong id="output-title">输出</strong><pre id="output" role="region" aria-labelledby="output-title" tabindex="0">运行结果会显示在这里。</pre></div>
+</div><div class="actions"><button type="button" id="run" class="primary">运行</button><button type="button" id="stop" disabled>停止</button><p id="status" role="status"></p></div>
+<p class="note">Tab 缩进 4 格 · Shift + Tab 离开编辑器 · Ctrl / ⌘ + Enter 运行</p><p class="note">在线编译不可用时，可打开 <a href="https://wandbox.org/" target="_blank" rel="noopener">Wandbox ↗</a>。</p></main></body></html>
